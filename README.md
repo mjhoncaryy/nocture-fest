@@ -16,4 +16,3 @@ npm run dev
 ```
 
 `npm test` runs the Vitest check and `npm run build` makes the production build.
- 
